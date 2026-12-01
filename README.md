@@ -18,7 +18,7 @@ In this module, I used QGIS to import, analyze and manipulate spatial data befor
 - Manipulated raster and vector sybology
 - Created a final layout of the data 
 
-## How to View / Run
+## How to View
 QGIS projects can be found in the projects folder and map outputs from the projects can be found in the outputs folder. 
 
 ## Repository Structure
