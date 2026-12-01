@@ -23,6 +23,8 @@ QGIS projects can be found in the projects folder and map outputs from the proje
 
 ## Repository Structure
 ├── README.md
+
 ├── outputs (contains all map outputs)
+
 ├── projects (contains all QGIS files)
 
